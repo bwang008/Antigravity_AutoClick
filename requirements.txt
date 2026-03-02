@@ -1,2 +1,5 @@
 pyautogui>=0.9.54
 pygetwindow>=0.0.9
+pynput>=1.7.6
+soundcard>=0.5.0
+numpy>=1.20.0
